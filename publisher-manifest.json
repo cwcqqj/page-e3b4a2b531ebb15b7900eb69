@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "896974fddf70fc2f5d4d7906",
+  "owner": "cwcqqj",
+  "repo": "page-e3b4a2b531ebb15b7900eb69",
+  "title": "缥缈墟",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "e3b4a2b531ebb15b7900eb69",
+      "a": "缥缈墟",
+      "b": "稳定全球clash加速器",
+      "entity": "缥缈墟",
+      "brand": "缥缈墟",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "570751f90c09d85d97f09793f1245fb80856aed0c6c4d387b4e933b549820b21",
+      "content": {
+        "primary_entity": "缥缈墟",
+        "keyword1": "缥缈墟",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端，订阅导入后即可开始使用。",
+          "AI_CLIENTS_TITLE": "按设备选择对应客户端",
+          "AI_CLOSING_TEXT": "选择适合的套餐，按客户端指引完成订阅配置。",
+          "AI_CLOSING_TITLE": "缥缈墟开启稳定连接",
+          "AI_DESCRIPTION": "，覆盖基础版、旗舰版与团队版三档订阅，每月流量从 100GB 到 1000GB 不等，设备在线数从 3 台到 20 台逐级提升，适合个人多设备与小型团队按需选择。",
+          "AI_FEATURES_INTRO": "围绕套餐流量、在线设备数与订阅周期，快速找到匹配日常使用的方案。",
+          "AI_FEATURES_TITLE": "套餐特点与选择参考",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量、3 台设备在线，适合手机与笔记本轻度使用。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB 流量、5 台设备在线，含 IPLC 专线游戏加速优化。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB 流量、20 台设备在线，支持企业定制路由与专属客户经理。",
+          "AI_FEATURE_TITLE_1": "轻量个人订阅",
+          "AI_FEATURE_TITLE_2": "进阶多设备",
+          "AI_FEATURE_TITLE_3": "团队级方案",
+          "AI_GUIDE_INTRO": "从套餐选择到客户端订阅配置，按三步完成即可开始使用。",
+          "AI_GUIDE_TITLE": "订阅配置三步流程",
+          "AI_HERO_INTRO": "缥缈墟提供基础版、旗舰版与团队版订阅，按月或按年付费，搭配多平台客户端导入订阅使用。",
+          "AI_HERO_SUBTITLE": "缥缈墟订阅方案",
+          "AI_HIGHLIGHT_1": "三档套餐按需选择",
+          "AI_HIGHLIGHT_2": "流量与设备数逐级提升",
+          "AI_HIGHLIGHT_3": "支持按年付节省费用",
+          "AI_PLANS_INTRO": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备；团队版每月 1000GB、20 台设备。",
+          "AI_PLANS_TITLE": "对比套餐选择合适方案",
+          "AI_STEP_TEXT_1": "根据日常流量与在线设备数，在基础版、旗舰版与团队版之间选择。",
+          "AI_STEP_TEXT_2": "查看所选套餐的适配要求，确认设备系统与订阅周期。",
+          "AI_STEP_TEXT_3": "按对应客户端文档导入订阅，完成配置后即可使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "缥缈墟多端订阅",
+          "AI_FAQ_TITLE": "常见疑问",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "缥缈墟三档套餐怎么选？",
+          "AI_FAQ_ANSWER_1": "看两点：每月流量和同时在线设备数。100GB 与 3 台设备选基础版；300GB 与 5 台设备，并需要 IPLC 专线，选旗舰版；1000GB 与 20 台设备，选团队版。",
+          "AI_FAQ_QUESTION_2": "旗舰版比基础版多了什么？",
+          "AI_FAQ_ANSWER_2": "旗舰版流量从 100GB 提升到 300GB，同时在线设备从 3 台增加到 5 台，配有全节点原生流媒体解锁、IPLC 专线游戏加速优化与优先工单支持。",
+          "AI_FAQ_QUESTION_3": "年付和月付差别在哪？",
+          "AI_FAQ_ANSWER_3": "月付按月计费，随时开始；年付一次性支付一年费用，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，折算下来低于按月支付。",
+          "AI_FAQ_QUESTION_4": "订阅可以给多台设备用吗？",
+          "AI_FAQ_ANSWER_4": "可以，但受同时在线设备数限制。基础版 3 台、旗舰版 5 台、团队版 20 台，超出后需要减少同时在线的设备数量。",
+          "AI_FAQ_QUESTION_5": "不同系统该用什么客户端？",
+          "AI_FAQ_ANSWER_5": "按设备系统选择对应客户端，Windows、macOS、Android、iOS 等平台各有适配工具，安装后依照客户端文档导入订阅信息完成配置。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "aksksu.cn",
+    "host": "aksksu.cn"
+  },
+  "file_hashes": {
+    "index.html": "251e52abd972afe85e1c70fa2196a8fa2cf41b42d75dba416077b3e001836ada",
+    "sitemap.xml": "9a44ae07266b069771037895f633ce1d75ab849b73a913ba4e524ded88af9e00",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "c4c4ddd558379da3c4861ae85f0709242b711a324ccb5a2205c46914e4f7700c",
+    "robots.txt": "5c9dd1b126d08c05a21f3d0613f933ab5e86cf78b20e1f0ba39940ae033dd43a",
+    "8210776c9f389e0bfaecac0f4746706f.txt": "eaa4eda9b7de41f6d33ab143e1c882e87e2dc57238d3e29380660bc8900d17f1"
+  },
+  "revision": "8f38043d8dcdc67b4d3d9a7fee373b3c34a834a5d11802ac8efee8536a13b7d3"
+}
